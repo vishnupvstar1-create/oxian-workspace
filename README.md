@@ -2,7 +2,7 @@
 
 A tactile, Neumorphic (Soft 3D) focus workspace built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**. Designed around dual-tone layered shadows, 3D cursor perspective, and calm interactive transitions, Oxian combines an animated onboarding flow with a working productivity dashboard.
 
-**Live Demo:** `https://your-vercel-url.vercel.app`
+**Live Demo:** `https://oxian-workspace.vercel.app/`
 
 ---
 
